@@ -1,0 +1,16 @@
+# Replace with your own project ref (Supabase dashboard → Project Settings → General),
+# or run `supabase link --project-ref <ref>` which overrides it locally.
+project_id = "lunchi-cameroon"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+# Set these to your Netlify URL so sign-up confirmation links come back to the right site.
+site_url = "http://localhost:8080"
+additional_redirect_urls = ["http://localhost:8080/login"]
+
+# The function verifies the caller's JWT and admin role itself (see index.ts).
+[functions.sync-to-sheets]
+verify_jwt = false

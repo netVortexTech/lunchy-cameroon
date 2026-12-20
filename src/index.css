@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 10% 96%;
+    --foreground: 218 10% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 10% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 10% 16%;
+
+    /* betPawa brand: lime #99E401 on charcoal #26292E */
+    --primary: 80 99% 45%;
+    --primary-foreground: 218 10% 16%;
+    /* Darker lime for text and icons on light backgrounds (readable) */
+    --primary-ink: 84 100% 24%;
+
+    --secondary: 218 8% 92%;
+    --secondary-foreground: 218 10% 16%;
+
+    --muted: 218 8% 94%;
+    --muted-foreground: 218 7% 40%;
+
+    --accent: 80 85% 93%;
+    --accent-foreground: 218 10% 16%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 218 9% 87%;
+    --input: 218 9% 87%;
+    --ring: 84 100% 24%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --slot-available: 84 100% 24%;
+    --slot-available-bg: 80 90% 93%;
+    --slot-warning: 38 92% 50%;
+    --slot-warning-bg: 38 92% 95%;
+    --slot-full: 0 72% 51%;
+    --slot-full-bg: 0 72% 96%;
+    --slot-pending: 218 10% 30%;
+    --slot-pending-bg: 218 10% 93%;
+
+    --header-bg: 218 10% 16%;
+    --header-foreground: 0 0% 100%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 218 10% 16%;
+    --sidebar-primary: 80 99% 45%;
+    --sidebar-primary-foreground: 218 10% 16%;
+    --sidebar-accent: 80 85% 93%;
+    --sidebar-accent-foreground: 218 10% 16%;
+    --sidebar-border: 218 9% 90%;
+    --sidebar-ring: 84 100% 24%;
+
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  ::selection {
+    background-color: hsl(var(--primary) / 0.35);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
